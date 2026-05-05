@@ -1,0 +1,79 @@
+/* Configurações Gerais */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #e3f2fd; /* Azul bem clarinho */
+    color: #0d47a1; /* Azul marinho para o texto */
+}
+
+/* Cabeçalho */
+header {
+    background-color: #1565c0; /* Azul médio */
+    color: white;
+    padding: 2rem;
+    text-align: center;
+}
+
+/* Menu de Navegação */
+nav {
+    background-color: #0d47a1; /* Azul escuro */
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Conteúdo Principal */
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #1976d2;
+    border-bottom: 2px solid #bbdefb;
+    padding-bottom: 5px;
+}
+
+/* Cartão de Ajuda */
+.card {
+    background-color: #bbdefb; /* Azul suave */
+    padding: 20px;
+    border-left: 5px solid #1565c0;
+    margin-top: 30px;
+}
+
+button {
+    background-color: #0d47a1;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1565c0;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 0.8rem;
+    color: #546e7a;
+}
